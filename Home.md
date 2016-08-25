@@ -2,7 +2,7 @@ Welcome to the Javascript-Practice wiki!
 
 These exercises help you to improve your JavaScript coding skills. Currently following sections are available, we are working hard to add more exercises. Happy Coding!
 
-1. JavaScript Basic
+1. [JavaScript Basic](www.google.com)
 1. JavaScript Functions
 1. JavaScript Recursion
 1. JavaScript Conditional Statements and loops
